@@ -431,7 +431,7 @@ export default function Portfolio() {
             ["School First", "11th and 12th State Board examinations"],
             ["Recognition", "Awards from educational and community organizations"],
           ].map(([place, event], index) => (
-            <motion.article className={`achievement-card${event === "Code O Clock 2K26" ? " leadership-card" : ""}`} key={event} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.05 }}>
+            <motion.article className="achievement-card" key={event} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.05 }}>
               <div className="trophy-icon">{index < 3 ? <Trophy /> : <Award />}</div>
               <div><span>{place}</span><h3>{event}</h3></div>
             </motion.article>
